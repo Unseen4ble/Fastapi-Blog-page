@@ -250,7 +250,7 @@ async def delete_user(user_id: int, current_user: CurrentUser, db: Annotated[Asy
         delete_profile_image(old_filename)
 
 
-#todo: change this shit
+#todo: change this shit to make it fit pre added pics
 @router.patch("/{user_id}/picture", response_model=UserPrivate)
 async def upload_profile_picture(user_id: int, file: UploadFile, current_user: CurrentUser, db: Annotated[AsyncSession, Depends(get_db)]):
     if current_user.id != user_id:
