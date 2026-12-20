@@ -6,7 +6,6 @@
 *.pyd
 *.pyo
 
-profile_pics/
 __pycache__/
 
 .venv/
